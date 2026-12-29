@@ -1,0 +1,3 @@
+Project Name: My First Git Project
+Branch Name: feature
+Purpose: Learning how to use Git branches.
